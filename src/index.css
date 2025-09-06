@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.padding-x{
+  @apply px-4 lg:px-7;
+}
+
+.padding-y{
+  @apply md:py-14 py-10;
+}
+
+button, a {
+  @apply cursor-pointer;
+}
+
+button{
+  @apply backdrop-blur
+}
+
+.border{
+  @apply border-zinc-600/40;
+}
