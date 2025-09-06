@@ -12,7 +12,7 @@ const Benefits = () => {
       <div className='absolute pt-14 inset-0 w-full md:px-4 lg:px-7'>
         <div className='bg-gradient-to-b from-zinc-900 from-0% to-100% to-zinc-950/0 absolute top-0 left-0 w-full h-3/10' />
         <div className='hidden md:block absolute top-0 left-0 size-full bg-zinc-950/50 z-10' />
-        <img src="img.jpg" alt="" className='h-full md:max-h-120 w-full object-cover' />
+        <img src="images/bg/img.jpg" alt="" className='h-full md:max-h-120 w-full object-cover' />
       </div>
 
       <Background 
